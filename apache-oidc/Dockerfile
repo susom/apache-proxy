@@ -1,5 +1,5 @@
-FROM httpd:2.4.71@sha256:19310e146a08911733b7a7703ddff97b6d8d510d4bc1e38a252db934e7437447
-# "Created": "2026-11-11T23:00:31.856985033Z", "Version":"2.4.71", VERSION="13 (trixie)"
+FROM httpd:2.4.72@sha256:9cf7522cf82993ba13c53f0a81ff3b4fff5ae2a7e50daaa95421fbf13f8ec82f
+# "Created": "2026-12-09T21:36:10.439546169Z", "Version":"2.4.72", VERSION="13 (trixie)"
 
 RUN apt-get update \
   && apt-get install -y --no-install-recommends wget ca-certificates libcjose0 libhiredis1.1.0 apache2-api-20120211 apache2-bin libldap2 libssl3 libldap-common \
